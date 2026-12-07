@@ -1,0 +1,1 @@
+SELECT * FROM v_tong_hop_sinh_vien ORDER BY tong_da_dong DESC;
